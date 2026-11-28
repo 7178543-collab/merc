@@ -1,9 +1,9 @@
 # Oversight briefing
 
-Generated 2026-11-28T10:18 | turn 14289 | data 63.3 h old | ~48 turns to season end
+Generated 2026-11-28T18:53 | turn 14289 | data 71.9 h old | ~40 turns to season end
 
 ## Flags
-- **HIGH** bot data is 63.3 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 71.9 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
@@ -22,18 +22,18 @@ Generated 2026-11-28T10:18 | turn 14289 | data 63.3 h old | ~48 turns to season 
 - failsafe level 3 (STOP), paused: jewellery, limestone
 
 ## Standing (live scoreboard)
-- legacy rank 62 of 616 (prestige rank 67): legacy 22315.3, prestige 3559.9; median legacy 3280.0
-- gap to the next rank up: 1436.0
-- top 5: Jerry Wylteshire (Hofkirchen) 257377.0; Hawys atte Broke (Kirchwerp) 191795.0; Minna K. Hahn (Bernfurt) 184756.0; Henger Lieske (Grandgues) 176530.0; Alphonse Segal (Rouhomme) 163564.0
+- legacy rank 62 of 618 (prestige rank 67): legacy 22457.3, prestige 3536.5; median legacy 3307.5
+- gap to the next rank up: 1478.6
+- top 5: Jerry Wylteshire (Hofkirchen) 259705.0; Hawys atte Broke (Kirchwerp) 193786.0; Minna K. Hahn (Bernfurt) 187602.0; Henger Lieske (Grandgues) 178656.0; Alphonse Segal (Rouhomme) 163984.0
 
 ## Town and contracts
 - Strasclives: None commoners, growth None, migration None, 6 households
-- church asks 3 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
-- we rank in production of: nets #10
-- workers: Barthélemy de Gaillon [('maritime', 2173.6), ('crafting', 157.6)]; Florise Plantier [('maritime', 2182.0), ('textile', 15.3)]; Chrétien Dunois [('textile', 1513.3), ('maritime', 155.6)]
+- church asks 4 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
+- we rank in production of: nets #9
+- workers: Barthélemy de Gaillon [('maritime', 2184.4), ('crafting', 157.6)]; Florise Plantier [('maritime', 2192.8), ('textile', 15.3)]; Chrétien Dunois [('textile', 1527.7), ('maritime', 155.6)]
 
 ## Prestige sources and drains (per turn, live)
-- to legacy -17.80; maintain 1 +8.00; sustenance +6.70; hold banquet 1 (meat) +2.80
+- to legacy -17.70; maintain 1 +8.00; sustenance +6.10; hold banquet 1 (meat) +0.00
 
 ## Capital and waste
 - biggest stock by value: 
