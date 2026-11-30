@@ -1,9 +1,9 @@
 # Oversight briefing
 
-Generated 2026-11-30T08:06 | turn 14289 | data 109.1 h old | ~2 turns to season end
+Generated 2026-11-30T21:21 | turn 14289 | data 122.4 h old | ~-10 turns to season end
 
 ## Flags
-- **HIGH** bot data is 109.1 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 122.4 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
@@ -22,18 +22,18 @@ Generated 2026-11-30T08:06 | turn 14289 | data 109.1 h old | ~2 turns to season 
 - failsafe level 3 (STOP), paused: jewellery, limestone
 
 ## Standing (live scoreboard)
-- legacy rank 62 of 629 (prestige rank 69): legacy 23117.4, prestige 3414.0; median legacy 3433.7
-- gap to the next rank up: 1019.7
-- top 5: Jerry Wylteshire (Hofkirchen) 271168.0; Hawys atte Broke (Kirchwerp) 202860.0; Minna K. Hahn (Bernfurt) 200303.0; Henger Lieske (Grandgues) 185013.0; Alphonse Segal (Rouhomme) 165502.0
+- legacy rank 62 of 630 (prestige rank 69): legacy 23168.6, prestige 3405.1; median legacy 3442.7
+- gap to the next rank up: 974.9
+- top 5: Jerry Wylteshire (Hofkirchen) 272093.0; Hawys atte Broke (Kirchwerp) 203525.0; Minna K. Hahn (Bernfurt) 201234.0; Henger Lieske (Grandgues) 185283.0; Alphonse Segal (Rouhomme) 165772.0
 
 ## Town and contracts
 - Strasclives: None commoners, growth None, migration None, 6 households
 - church asks 2 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
 - we rank in production of: nets #9
-- workers: Barthélemy de Gaillon [('maritime', 2235.7), ('crafting', 157.6)]; Florise Plantier [('maritime', 2244.1), ('textile', 15.3)]; Chrétien Dunois [('textile', 1595.1), ('maritime', 155.6)]
+- workers: Barthélemy de Gaillon [('maritime', 2253.3), ('crafting', 157.6)]; Florise Plantier [('maritime', 2261.7), ('textile', 15.3)]; Chrétien Dunois [('textile', 1619.8), ('maritime', 155.6)]
 
 ## Prestige sources and drains (per turn, live)
-- to legacy -17.08; maintain 1 +8.00; sustenance +6.10; hold banquet 1 (meat) +0.00
+- to legacy -16.90; maintain 1 +8.00; sustenance +5.80; hold banquet 1 (meat) +0.00
 
 ## Capital and waste
 - biggest stock by value: 
