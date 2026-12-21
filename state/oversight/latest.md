@@ -1,9 +1,9 @@
 # Oversight briefing
 
-Generated 2026-12-21T01:59 | turn 14289 | data 607.0 h old | ~-494 turns to season end
+Generated 2026-12-21T08:48 | turn 14289 | data 613.8 h old | ~-501 turns to season end
 
 ## Flags
-- **HIGH** bot data is 607.0 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 613.8 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
@@ -30,10 +30,10 @@ Generated 2026-12-21T01:59 | turn 14289 | data 607.0 h old | ~-494 turns to seas
 - Strasclives: None commoners, growth None, migration None, 7 households
 - church asks 4 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
 - we rank in production of: nets #9
-- workers: Barthélemy de Gaillon [('maritime', 2906.7), ('crafting', 157.6)]; Florise Plantier [('maritime', 2915.1), ('textile', 15.3)]; Chrétien Dunois [('textile', 2450.3), ('maritime', 155.6)]
+- workers: Barthélemy de Gaillon [('maritime', 2916.1), ('crafting', 157.6)]; Florise Plantier [('maritime', 2924.5), ('textile', 15.3)]; Chrétien Dunois [('textile', 2462.1), ('maritime', 155.6)]
 
 ## Prestige sources and drains (per turn, live)
-- to legacy -17.69; maintain 1 +8.00; sustenance +7.60; hold banquet 1 (meat) +2.80
+- to legacy -17.71; maintain 1 +8.00; sustenance +7.60; hold banquet 1 (meat) +2.80
 
 ## Capital and waste
 - biggest stock by value: 
