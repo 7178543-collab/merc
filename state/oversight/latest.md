@@ -1,9 +1,9 @@
 # Oversight briefing
 
-Generated 2026-12-28T00:59 | turn 14289 | data 774.0 h old | ~-661 turns to season end
+Generated 2026-12-28T08:00 | turn 14289 | data 781.0 h old | ~-669 turns to season end
 
 ## Flags
-- **HIGH** bot data is 774.0 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 781.0 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
@@ -27,13 +27,13 @@ Generated 2026-12-28T00:59 | turn 14289 | data 774.0 h old | ~-661 turns to seas
 - top 5: Jerry Wylteshire (Hofkirchen) 272093.0; Hawys atte Broke (Kirchwerp) 203525.0; Minna K. Hahn (Bernfurt) 201234.0; Henger Lieske (Grandgues) 185283.0; Alphonse Segal (Rouhomme) 165772.0
 
 ## Town and contracts
-- Strasclives: None commoners, growth None, migration None, 7 households
-- church asks 3 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
+- Strasclives: None commoners, growth None, migration None, 8 households
+- church asks 2 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
 - we rank in production of: nets #9
-- workers: Barthélemy de Gaillon [('maritime', 3132.1), ('crafting', 157.6)]; Florise Plantier [('maritime', 3140.5), ('textile', 15.3)]; Chrétien Dunois [('textile', 2732.5), ('maritime', 155.6)]
+- workers: Barthélemy de Gaillon [('maritime', 3142.9), ('crafting', 157.6)]; Florise Plantier [('maritime', 3151.3), ('textile', 15.3)]; Chrétien Dunois [('textile', 2746.0), ('maritime', 155.6)]
 
 ## Prestige sources and drains (per turn, live)
-- to legacy -18.02; maintain 1 +8.00; sustenance +7.00; hold banquet 1 (meat) +2.80
+- to legacy -18.02; maintain 1 +8.00; sustenance +7.60; hold banquet 1 (meat) +2.80
 
 ## Capital and waste
 - biggest stock by value: 
