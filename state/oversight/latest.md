@@ -1,13 +1,14 @@
 # Oversight briefing
 
-Generated 2026-12-29T18:46 | turn 14289 | data 815.8 h old | ~-703 turns to season end
+Generated 2026-12-30T00:32 | turn 14289 | data 821.6 h old | ~-709 turns to season end
 
 ## Flags
-- **HIGH** bot data is 815.8 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 821.6 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
 - **HIGH** business value is falling 1159/turn
+- **LOW** API read problems: /player: HTTPError; /scoreboard/main: HTTPError; /scoreboard/production: HTTPError
 
 ## Cash
 - now 0.0 | last 6 / 12 / 24 turns: -11230 / -10624 / -11476 | trend -1190 per turn
@@ -21,19 +22,11 @@ Generated 2026-12-29T18:46 | turn 14289 | data 815.8 h old | ~-703 turns to seas
 - banquet: hold banquet 1 (meat) at 0.7 of 1.0
 - failsafe level 3 (STOP), paused: jewellery, limestone
 
-## Standing (live scoreboard)
-- legacy rank 62 of 630 (prestige rank 69): legacy 23168.6, prestige 3405.1; median legacy 3442.7
-- gap to the next rank up: 974.9
-- top 5: Jerry Wylteshire (Hofkirchen) 272093.0; Hawys atte Broke (Kirchwerp) 203525.0; Minna K. Hahn (Bernfurt) 201234.0; Henger Lieske (Grandgues) 185283.0; Alphonse Segal (Rouhomme) 165772.0
-
 ## Town and contracts
-- Strasclives: None commoners, growth None, migration None, 8 households
-- church asks 3 | contracts {'done': 37, 'rejected': 5, 'cancelled': 1}
-- we rank in production of: nets #9
-- workers: Barthélemy de Gaillon [('maritime', 3188.8), ('crafting', 157.6)]; Florise Plantier [('maritime', 3197.2), ('textile', 15.3)]; Chrétien Dunois [('textile', 2803.5), ('maritime', 155.6)]
-
-## Prestige sources and drains (per turn, live)
-- to legacy -18.08; maintain 1 +8.00; sustenance +7.60; hold banquet 1 (meat) +2.80
+- Strasclives: None commoners, growth None, migration None, None households
+- church asks 0 | contracts {}
+- we rank in production of: nothing in the top lists
+- workers: 
 
 ## Capital and waste
 - biggest stock by value: 
