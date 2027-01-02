@@ -1,9 +1,9 @@
 # Oversight briefing
 
-Generated 2027-01-01T22:41 | turn 14289 | data 891.7 h old | ~-779 turns to season end
+Generated 2027-01-02T03:24 | turn 14289 | data 896.4 h old | ~-784 turns to season end
 
 ## Flags
-- **HIGH** bot data is 891.7 h old: the GitHub clock or merc-actor may have stopped
+- **HIGH** bot data is 896.4 h old: the GitHub clock or merc-actor may have stopped
 - **HIGH** cash 0 is under 2x the floor (1600)
 - **HIGH** cash is falling 1190/turn over the last 12 turns
 - **HIGH** failsafe is at STOP: discretionary buys are paused (jewellery, limestone)
